@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\homework\\preject08\\project08_sungyooon\\source\\project08_sungyooon\\project08_sungyooon.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\homework\\preject08\\project08_sungyooon\\intermediate\\build\\win64\\x64\\project08_sungyoooneditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.inclorderoldest.h.pch",
+        "Includes": [
+            "c:\\homework\\preject08\\project08_sungyooon\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\project08_sungyooon\\definitions.project08_sungyooon.h",
+            "c:\\homework\\preject08\\project08_sungyooon\\source\\project08_sungyooon\\project08_sungyooon.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

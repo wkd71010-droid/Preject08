@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\Project08_SungYooon.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Project08_SungYooon.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\Project08_SungYooonEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Config\HoloLens">
+      <UniqueIdentifier>{4C8DD267-CDE7-336F-8602-F5F485D22BAB}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\HoloLens\HoloLensEngine.ini">
+      <Filter>Config\HoloLens</Filter>
+    </None>
+    <Filter Include="Source\Project08_SungYooon">
+      <UniqueIdentifier>{B1241FAE-DCD0-3FBB-92CC-81BF454DFF80}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Project08_SungYooon\Project08_SungYooon.Build.cs">
+      <Filter>Source\Project08_SungYooon</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Project08_SungYooon\Project08_SungYooon.cpp">
+      <Filter>Source\Project08_SungYooon</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Project08_SungYooon\Project08_SungYooon.h">
+      <Filter>Source\Project08_SungYooon</Filter>
+    </ClInclude>
+    <Filter Include="Source\Project08_SungYooon\Private">
+      <UniqueIdentifier>{5D53F651-BF63-3D84-81F8-77147F35FDFF}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Project08_SungYooon\Private\MyGameMode.cpp">
+      <Filter>Source\Project08_SungYooon\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Project08_SungYooon\Private\MyGameState.cpp">
+      <Filter>Source\Project08_SungYooon\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Project08_SungYooon\Private\SpawnVolume.cpp">
+      <Filter>Source\Project08_SungYooon\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\Project08_SungYooon\Public">
+      <UniqueIdentifier>{3F0A6535-B57E-36B7-B7CF-910A489CAC0E}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\Project08_SungYooon\Public\MyGameMode.h">
+      <Filter>Source\Project08_SungYooon\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Project08_SungYooon\Public\MyGameState.h">
+      <Filter>Source\Project08_SungYooon\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Project08_SungYooon\Public\SpawnVolume.h">
+      <Filter>Source\Project08_SungYooon\Public</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

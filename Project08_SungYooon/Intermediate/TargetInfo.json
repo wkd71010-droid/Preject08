@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Project08_SungYooon",
+			"Path": "..\\Source\\Project08_SungYooon.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "Project08_SungYooonEditor",
+			"Path": "..\\Source\\Project08_SungYooonEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
